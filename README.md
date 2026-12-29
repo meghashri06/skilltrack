@@ -1,5 +1,21 @@
-# 🎓 SkillTrack
-**One place for a student to manage their profile, certificates and internships.**
+# 🎓 SkillTrack: Student Skill Tracking Platform
+
+SkillTrack keeps a record of **what a student has achieved**: which certificates they have earned and which internships they have done, all in one place.
+
+## The problem
+Certificates and internship details end up scattered across phones, emails and folders, and are hard to collect when placements or reviews arrive.
+
+## What you can track
+| Record | Details stored |
+| :-- | :-- |
+| Student | Name, register number, email, phone, department, year, section, college |
+| Certificate | Certificate name, issuing organization, issue date, certificate image |
+| Internship | Company, role, start and end date, status, reference link |
+
+## Features
+- Add, view, edit and delete students, certificates and internships
+- Upload and preview certificate images
+- Dashboard with career statistics
 
 ## Screenshots
 <img width="1531" height="728" alt="image" src="https://github.com/user-attachments/assets/8157931e-384a-48d2-9f16-e8fdd62685c1" />
@@ -9,21 +25,16 @@
 <img width="1533" height="722" alt="image" src="https://github.com/user-attachments/assets/3d647142-b410-4b9b-b63d-60043f4a6020" />
 <img width="1527" height="730" alt="image" src="https://github.com/user-attachments/assets/856f8c05-0857-4042-9e70-da507c8405e4" />
 
-## Features
-- Add, view, edit and delete students, certificates and internships
-- Certificate image upload and preview
-- Dashboard with career statistics
-- Internship status and reference links
+## How it is built
+`React app → REST API (Spring Boot) → MySQL`
 
-## Built with
 | Layer | Tools |
 | :-- | :-- |
 | Frontend | React, Vite, Axios, CSS |
 | Backend | Java, Spring Boot, Spring Data JPA, Maven |
 | Database | MySQL |
 
-## REST API
-`/api/students`, `/api/certificates`, `/api/internships` (GET, POST, PUT, DELETE)
+API routes: `/api/students`, `/api/certificates`, `/api/internships` (GET, POST, PUT, DELETE)
 
 ## Run it
 1. Create a MySQL database named `skilltrack_db` and set your own username and password in `src/main/resources/application.properties`.
