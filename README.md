@@ -1,23 +1,7 @@
-# SkillTrack
+# 🎓 SkillTrack
+**One place for a student to manage their profile, certificates and internships.**
 
-### Track Your Skills. Showcase Your Growth.
-
-SkillTrack is a Student Career Management System designed to help students manage their academic profile, certificates, and internship experiences in one platform.
-
-## 🚀 Features
-
-- 👨‍🎓 Student Profile Management
-- 🏆 Certificate Management
-- 🖼️ Certificate Image Upload & Preview
-- 💼 Internship Tracking
-- 📊 Dashboard with Career Statistics
-- ✏️ Edit and Update Records
-- 🗑️ Delete Records
-- 🔗 Internship Reference Links
-- 📱 Responsive User Interface
-
-
-Proof
+## Screenshots
 <img width="1531" height="728" alt="image" src="https://github.com/user-attachments/assets/8157931e-384a-48d2-9f16-e8fdd62685c1" />
 <img width="1535" height="730" alt="image" src="https://github.com/user-attachments/assets/dc258dbb-9939-49ce-bcc6-9232c06dd02e" />
 <img width="1535" height="722" alt="image" src="https://github.com/user-attachments/assets/7ba8994c-4a0c-4990-b3e0-ba1922b67099" />
@@ -25,48 +9,26 @@ Proof
 <img width="1533" height="722" alt="image" src="https://github.com/user-attachments/assets/3d647142-b410-4b9b-b63d-60043f4a6020" />
 <img width="1527" height="730" alt="image" src="https://github.com/user-attachments/assets/856f8c05-0857-4042-9e70-da507c8405e4" />
 
+## Features
+- Add, view, edit and delete students, certificates and internships
+- Certificate image upload and preview
+- Dashboard with career statistics
+- Internship status and reference links
 
+## Built with
+| Layer | Tools |
+| :-- | :-- |
+| Frontend | React, Vite, Axios, CSS |
+| Backend | Java, Spring Boot, Spring Data JPA, Maven |
+| Database | MySQL |
 
-## 🛠️ Technology Stack
+## REST API
+`/api/students`, `/api/certificates`, `/api/internships` (GET, POST, PUT, DELETE)
 
-### Frontend
-- React.js
-- Vite
-- Axios
-- CSS
+## Run it
+1. Create a MySQL database named `skilltrack_db` and set your own username and password in `src/main/resources/application.properties`.
+2. Backend: `./mvnw spring-boot:run` (port 8080)
+3. Frontend: `cd skilltrack-frontend && npm install && npm run dev`
 
-### Backend
-- Java
-- Spring Boot
-- Spring Data JPA
-- REST API
-- Maven
-
-### Database
-- MySQL
-
-### Tools
-- Postman
-- Git
-- GitHub
-- VS Code
-
-## 📂 Project Structure
-
-```text
-skilltrack/
-│
-├── backend/
-│   ├── src/
-│   │   └── main/
-│   │       ├── java/
-│   │       └── resources/
-│   └── pom.xml
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── vite.config.js
-│
-└── README.md
+---
+Built by [Meghashri Chandrasekaran](https://github.com/meghashri06)
